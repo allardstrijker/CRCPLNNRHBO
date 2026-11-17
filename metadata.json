@@ -1,0 +1,7 @@
+{
+  "name": "CRCPLNNRHBO",
+  "description": "Onderwijskundige curriculum planner voor het HBO op basis van Landelijke Opleidingsprofielen en het Miller-raamwerk.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

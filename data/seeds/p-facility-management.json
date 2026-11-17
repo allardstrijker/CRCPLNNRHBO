@@ -1,0 +1,1413 @@
+{
+  "id": "p-facility-management",
+  "title": "HBO Facility Management: Workplace Innovation, Real Estate & Hospitality",
+  "createdAt": "2026-08-31T09:00:00.000Z",
+  "updatedAt": "2026-09-01T14:30:00.000Z",
+  "dossier": {
+    "id": "dossier-facility-management",
+    "titel": "HBO Facility Management (LOFM / HBS FM 2026)",
+    "createdAt": "2026-08-31T09:00:00.000Z",
+    "updatedAt": "2026-09-01T14:30:00.000Z",
+    "stappenStatus": {
+      "huidigeStap": 0,
+      "stappen": {
+        "0": {
+          "isCompleted": true,
+          "isValid": true,
+          "laatstAangepast": "2026-08-31T09:00:00.000Z"
+        },
+        "1": {
+          "isCompleted": true,
+          "isValid": true,
+          "laatstAangepast": "2026-08-31T09:30:00.000Z"
+        },
+        "2": {
+          "isCompleted": true,
+          "isValid": true,
+          "laatstAangepast": "2026-08-31T10:00:00.000Z"
+        },
+        "3": {
+          "isCompleted": true,
+          "isValid": true,
+          "laatstAangepast": "2026-08-31T10:30:00.000Z"
+        },
+        "4": {
+          "isCompleted": true,
+          "isValid": true,
+          "laatstAangepast": "2026-08-31T11:00:00.000Z"
+        },
+        "5": {
+          "isCompleted": true,
+          "isValid": true,
+          "laatstAangepast": "2026-08-31T11:30:00.000Z"
+        },
+        "6": {
+          "isCompleted": true,
+          "isValid": true,
+          "laatstAangepast": "2026-08-31T12:00:00.000Z"
+        },
+        "7": {
+          "isCompleted": true,
+          "isValid": true,
+          "laatstAangepast": "2026-08-31T12:30:00.000Z"
+        }
+      }
+    },
+    "kwaliteitskader": {
+      "totaalEC": 240,
+      "jaarlijkseEC": 60,
+      "aantalLeerjaren": 4,
+      "minKerntaken": 8,
+      "minDeeltaken": 8
+    },
+    "aanvullendeDocumenten": [
+      {
+        "id": "doc-lofm-kader",
+        "naam": "Landelijk Opleidingsprofiel Facility Management (LOFM).pdf",
+        "type": "pdf",
+        "categorie": "Strategiedocument",
+        "datum": "2026-08-31",
+        "samenvatting": "Landelijk competentieprofiel en domeinbeschrijving HBO Facility Management (LOFM / Vereniging Hogescholen) met kerntaken op gebied van huisvesting, services, inkoop en regie."
+      },
+      {
+        "id": "doc-hbs-fm",
+        "naam": "HBS FM 2026 08 31. Kerntaak deeltaken en prestaties.pdf",
+        "type": "pdf",
+        "categorie": "Kwaliteitskader",
+        "datum": "2026-08-31",
+        "samenvatting": "Werkdocument Hospitality Business School (HBS) inzake kerntaken, deeltaken, BOKSA-bouwstenen en formatieve meetlatten voor Facility Management."
+      }
+    ],
+    "beroepsprofiel": {
+      "id": "hbo-fm-lofm",
+      "titel": "HBO Facility Management: Workplace Innovation, Real Estate & Hospitality",
+      "opleiding": "Facility Management (Bachelor of Science - BSc)",
+      "domein": "Economie, Management & Gebouwde Omgeving (LOFM)",
+      "bron": "Landelijk Opleidingsprofiel Facility Management (LOFM) / HBS FM 2026 / Vereniging Hogescholen",
+      "bronDocumentTitel": "Landelijk Opleidingsprofiel Facility Management & HBS FM Kwaliteitskader (PDF)",
+      "crohoCode": "34455",
+      "vaststellingsjaar": "2021-2026",
+      "landelijkOverleg": "Landelijk Overleg Opleidingen Facility Management (LOFM) / Vereniging Hogescholen",
+      "beschrijving": "De Facility Management professional (FM) ontwerpt, regisseert en optimaliseert werkomgevingen, huisvesting en gastvrije facilitaire diensten. De focus ligt op strategische werkplekinnovatie, duurzaam vastgoedbeheer (ESG/circulair), smart building technologieën en customer experience in multidisciplinaire organisaties.",
+      "nlqfNiveau": 6,
+      "totaalEC": 240,
+      "onderwijskundigeKaders": {
+        "plompFase": "ontwerp",
+        "millerFocus": "Geleidelijke opbouw van facilitaire vakkennis en service design (Knows/Knows How in jr 1-2) naar complexe regie over vastgoedtransities en afstuderen in de beroepspraktijk (Shows How/Does in jr 3-4).",
+        "keuzeverantwoording": "Gebaseerd op de 5 landelijke LOFM-kerntaken, NEN-EN 15221 / ISO 41001 normenkaders en Zelcom onderwijskundige alignment."
+      },
+      "kerntaken": [
+        {
+          "id": "kt-fm-1",
+          "code": "KT1",
+          "titel": "Ontwikkelen van een Strategische Facilitaire Visie & Huisvestingsbeleid",
+          "beschrijving": "Analyseren van primaire organisatieprocessen en strategische doelstellingen en vertalen naar een toekomstbestendig huisvestings- en werkplekconcept (ESG, circulair, activity-based work).",
+          "millerNiveau": "Shows How",
+          "boksa": {
+            "knowledge": [
+              "Strategisch Facility Management (SFM)",
+              "Corporate Real Estate Management (CREM)",
+              "Activity Based Working & Hybride Werken",
+              "ESG & Duurzaamheidskaders (CSRD, Paris Proof)"
+            ],
+            "skills": [
+              "Strategische behoeftenanalyse",
+              "Scenarioplanning & forecasting",
+              "Financial modeling (TCO & ROI)",
+              "Beleidsmatig adviseren op directieniveau"
+            ],
+            "attitudes": [
+              "Strategisch omgevingsbewustzijn",
+              "Toekomstgericht en visionair denken",
+              "Duurzaamheidsgericht leiderschap"
+            ]
+          },
+          "deeltaken": [
+            {
+              "id": "dt-fm-1.1",
+              "code": "DT1.1",
+              "titel": "Organisatie- en gebruikersbehoefteanalyse uitvoeren",
+              "beschrijving": "Brengt de behoeften van de primaire organisatie, stakeholders en eindgebruikers methodisch in kaart en relateert deze aan facilitaire doelen.",
+              "millerNiveau": "Knows How",
+              "boksa": {
+                "knowledge": [
+                  "Stakeholderanalyse methodieken",
+                  "User experience in werkomgevingen",
+                  "Organisatiecultuur en veranderingsbereidheid"
+                ],
+                "skills": [
+                  "Kwalitatieve en kwantitatieve datacollectie",
+                  "Workplace observation & heatmaps",
+                  "Data-analyse en persona-ontwikkeling"
+                ],
+                "attitudes": [
+                  "Empathisch luisteren naar eindgebruikers",
+                  "Objectieve interpretatie van data"
+                ]
+              },
+              "prestaties": [
+                {
+                  "id": "pi-fm-1.1a",
+                  "code": "PI1.1a",
+                  "gekoppeldeDeeltaakCode": "DT1.1",
+                  "gekoppeldePrestatieCode": "PI1.1a",
+                  "titel": "Gebruikersbehoefte- en werkplekanalyserapport opstellen",
+                  "formulering": "De student analyseert systematisch de werkplekbehoeften en dynamiek van de primaire organisatie en stelt een onderbouwd behoefteprofiel op.",
+                  "bloomWerkwoord": "Analyseren",
+                  "millerNiveau": "Knows How",
+                  "toetsing": "Onderzoeksrapport & Stakeholderpresentatie",
+                  "toetscriterium": "Het rapport geeft een valide weergave van de organisatiebehoeften en vertaalt deze naar kwantitatieve en kwalitatieve ontwerpeisen.",
+                  "boksaAansluiting": {
+                    "kennis": "Methodologie van werkplekonderzoek en gebruikersgedrag",
+                    "vaardigheid": "Uitvoeren van interviews, surveys en observatiestudies",
+                    "houding": "Zorgvuldige en neutrale houding richting alle gebruikersgroepen"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "dt-fm-1.2",
+              "code": "DT1.2",
+              "titel": "Duurzame huisvestings- en werkplekstrategie ontwerpen",
+              "beschrijving": "Ontwerpt een innovatief, inclusief en circulair werkplekconcept dat hybride werken, vitaliteit en productiviteit stimuleert.",
+              "millerNiveau": "Shows How",
+              "boksa": {
+                "knowledge": [
+                  "Workplace concepts (activity based, biophilic design)",
+                  "Circular facility management & materiaalomloop",
+                  "WELL & BREEAM certificeringsrichtlijnen"
+                ],
+                "skills": [
+                  "Ruimtelijke vlekkenplannen ontwerpen",
+                  "Circulaire business cases opstellen",
+                  "Scenario-evaluatie uitvoeren"
+                ],
+                "attitudes": [
+                  "Creativiteit en innovatiedrang",
+                  "Focus op welzijn en inclusie"
+                ]
+              },
+              "prestaties": [
+                {
+                  "id": "pi-fm-1.2a",
+                  "code": "PI1.2a",
+                  "gekoppeldeDeeltaakCode": "DT1.2",
+                  "gekoppeldePrestatieCode": "PI1.2a",
+                  "titel": "Strategisch werkplek- en huisvestingsconcept ontwerpen",
+                  "formulering": "De student ontwerpt een integraal, duurzaam werkplekconcept met onderbouwing van ruimtelijke indeling, circulariteit en gebruikerswelzijn.",
+                  "bloomWerkwoord": "Ontwerpen",
+                  "millerNiveau": "Shows How",
+                  "toetsing": "Beroepsproduct: Strategisch Werkplekconcept & Visualisatie",
+                  "toetscriterium": "Het concept integreert bewezen welzijns- en duurzaamheidscriteria en sluit naadloos aan op de organisatiestrategie.",
+                  "boksaAansluiting": {
+                    "kennis": "Werkplekergonomie, circulariteit en milieukaders",
+                    "vaardigheid": "Ruimtelijk en conceptueel ontwerpen",
+                    "houding": "Pleitbezorger voor gezonde en toekomstgerichte werkomgevingen"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "dt-fm-1.3",
+              "code": "DT1.3",
+              "titel": "Strategisch facilitair meerjarenbeleidsplan formuleren",
+              "beschrijving": "Vertaalt de huisvestings- en servicevisie naar een realistisch meerjarenbeleidsplan inclusief business case, risicoanalyse en KPI-dashboards.",
+              "millerNiveau": "Shows How",
+              "boksa": {
+                "knowledge": [
+                  "Total Cost of Ownership (TCO)",
+                  "Facilitaire governance & risicomanagement",
+                  "KPI- en OKR-ontwerp"
+                ],
+                "skills": [
+                  "Financiële ramingen en cashflow prognoses opstellen",
+                  "Risico-inventarisatie en mitigatiestrategieën",
+                  "Directieadvies opstellen"
+                ],
+                "attitudes": [
+                  "Financieel-zakelijke scherpte",
+                  "Ethisch en transparant handelen"
+                ]
+              },
+              "prestaties": [
+                {
+                  "id": "pi-fm-1.3a",
+                  "code": "PI1.3a",
+                  "gekoppeldeDeeltaakCode": "DT1.3",
+                  "gekoppeldePrestatieCode": "PI1.3a",
+                  "titel": "Strategisch facilitair meerjarenbeleidsplan & TCO-advies",
+                  "formulering": "De student stelt een onderbouwd meerjarenbeleidsplan op met business case, risicoanalyse en implementatieroadmap voor het MT.",
+                  "bloomWerkwoord": "Adviseren",
+                  "millerNiveau": "Shows How",
+                  "toetsing": "Beleidsadviesrapport & Criteriumgericht interview",
+                  "toetscriterium": "Het meerjarenplan is financieel en operationeel realistisch onderbouwd en bevat meetbare succesindicatoren.",
+                  "boksaAansluiting": {
+                    "kennis": "Financiële kengetallen van vastgoed en services",
+                    "vaardigheid": "Business case berekening en risicomodellering",
+                    "houding": "Overtuigend en professioneel richting opdrachtgevers"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "kt-fm-2",
+          "code": "KT2",
+          "titel": "Ontwerpen en Regisseren van Facilitaire Diensten & Hospitality",
+          "beschrijving": "Ontwikkelen van gastvrije facilitaire serviceconcepten (catering, schoonmaak, hospitality, logistiek, event support) met focus op beleving, SLA-kwaliteit en service design.",
+          "millerNiveau": "Shows How",
+          "boksa": {
+            "knowledge": [
+              "Service Design Thinking & Customer Journey mapping",
+              "Hospitality-concepten en hostmanship",
+              "NEN-EN 15221 normering & Service Level Agreements",
+              "Kwaliteitsmanagementsystemen (ISO 9001/41001)"
+            ],
+            "skills": [
+              "Customer journey mapping en blueprinting",
+              "Service Level Agreement specificatie",
+              "Kwaliteitsauditing en mystery guest onderzoek",
+              "Gasten- en gebruikerscommunicatie"
+            ],
+            "attitudes": [
+              "Gastvrije en servicegerichte grondhouding",
+              "Oog voor detail en belevingswaarde",
+              "Empathie en wendbaarheid"
+            ]
+          },
+          "deeltaken": [
+            {
+              "id": "dt-fm-2.1",
+              "code": "DT2.1",
+              "titel": "Customer en Employee Journey in kaart brengen en optimaliseren",
+              "beschrijving": "Onderzoekt en ontwerpt contactmomenten en touchpoints van bezoekers en medewerkers in de facilitaire omgeving.",
+              "millerNiveau": "Knows How",
+              "boksa": {
+                "knowledge": [
+                  "Touchpoint-analyse",
+                  "Belevingspsychologie en service touchpoints",
+                  "Feedbackloops en NPS-metingen"
+                ],
+                "skills": [
+                  "Service blueprinting",
+                  "Empathiemapping",
+                  "Co-creatiesessies faciliteren"
+                ],
+                "attitudes": [
+                  "Gebruikersgerichtheid",
+                  "Open voor feedback"
+                ]
+              },
+              "prestaties": [
+                {
+                  "id": "pi-fm-2.1a",
+                  "code": "PI2.1a",
+                  "gekoppeldeDeeltaakCode": "DT2.1",
+                  "gekoppeldePrestatieCode": "PI2.1a",
+                  "titel": "Service blueprint en touchpointverbeterplan ontwerpen",
+                  "formulering": "De student brengt de integrale gebruikersreis in kaart en ontwerpt concrete verbeterinterventies voor facilitaire touchpoints.",
+                  "bloomWerkwoord": "Ontwerpen",
+                  "millerNiveau": "Shows How",
+                  "toetsing": "Service Blueprint & Pitch",
+                  "toetscriterium": "De service blueprint koppelt frontstage gebruikerservaring logisch aan backstage operationele processen.",
+                  "boksaAansluiting": {
+                    "kennis": "Service design methodieken",
+                    "vaardigheid": "Visualiseren van processen en interacties",
+                    "houding": "Focus op gastbeleving en operationele haalbaarheid"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "dt-fm-2.2",
+              "code": "DT2.2",
+              "titel": "Innovatief facilitair serviceconcept ontwikkelen",
+              "beschrijving": "Ontwikkelt een vernieuwend serviceconcept voor catering, hospitality of wellness dat aansluit bij duurzaamheids- en gezondheidsdoelen.",
+              "millerNiveau": "Shows How",
+              "boksa": {
+                "knowledge": [
+                  "Conceptontwikkeling in F&B en wellness",
+                  "Gedragssturing (nudging)",
+                  "Duurzame catering (no-waste, plant-based)"
+                ],
+                "skills": [
+                  "Conceptontwerp en prototyping",
+                  "Business model canvas invullen",
+                  "Presentatie en storytelling"
+                ],
+                "attitudes": [
+                  "Creativiteit en passie voor gastvrijheid",
+                  "Verantwoordelijkheid voor gezonde leefstijl"
+                ]
+              },
+              "prestaties": [
+                {
+                  "id": "pi-fm-2.2a",
+                  "code": "PI2.2a",
+                  "gekoppeldeDeeltaakCode": "DT2.2",
+                  "gekoppeldePrestatieCode": "PI2.2a",
+                  "titel": "Innovatief serviceconcept & haalbaarheidsplan presenteren",
+                  "formulering": "De student ontwerpt een doordacht facilitair serviceconcept en toont de operationele en financiële haalbaarheid aan.",
+                  "bloomWerkwoord": "Demonstreren",
+                  "millerNiveau": "Shows How",
+                  "toetsing": "Conceptpresentatie & Business Case",
+                  "toetscriterium": "Het serviceconcept is onderscheidend, sluit aan op de trends en is financieel en organisatorisch uitvoerbaar.",
+                  "boksaAansluiting": {
+                    "kennis": "Conceptontwikkeling en food/wellness trends",
+                    "vaardigheid": "Prototyping en business modeling",
+                    "houding": "Ondernemende en vernieuwende instelling"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "dt-fm-2.3",
+              "code": "DT2.3",
+              "titel": "SLA's, kwaliteitsstandaarden en audits borgen",
+              "beschrijving": "Stelt heldere kwaliteitskaders en Service Level Agreements op en meet de prestaties met audits en gebruikersmetingen.",
+              "millerNiveau": "Shows How",
+              "boksa": {
+                "knowledge": [
+                  "ISO 41001 normeringen",
+                  "SLA-structuren en boete/bonusregelingen",
+                  "Kwaliteitsborgingssystemen (VSR-KMS)"
+                ],
+                "skills": [
+                  "Specificeren van prestatie-eisen",
+                  "Audittechnieken en inspecties",
+                  "Kwaliteitsrapportages opstellen"
+                ],
+                "attitudes": [
+                  "Nauwkeurigheid en integriteit",
+                  "Constructieve sturing op partnerschap"
+                ]
+              },
+              "prestaties": [
+                {
+                  "id": "pi-fm-2.3a",
+                  "code": "PI2.3a",
+                  "gekoppeldeDeeltaakCode": "DT2.3",
+                  "gekoppeldePrestatieCode": "PI2.3a",
+                  "titel": "SLA-kader en kwaliteitsauditrapport opstellen",
+                  "formulering": "De student formuleert meetbare SLA-specificaties en voert een kwaliteitsaudit uit conform NEN/ISO-kaders.",
+                  "bloomWerkwoord": "Evalueren",
+                  "millerNiveau": "Shows How",
+                  "toetsing": "Auditdossier & Verbetervoorstel",
+                  "toetscriterium": "De SLA bevat objectieve KPI's en de audit is methodisch correct en navolgbaar uitgevoerd.",
+                  "boksaAansluiting": {
+                    "kennis": "Kwaliteitsnormen en meettechnieken",
+                    "vaardigheid": "Auditing en data-analyse",
+                    "houding": "Objectieve en professionele houding"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "kt-fm-3",
+          "code": "KT3",
+          "titel": "Managen van Gebouwen, Duurzaam Vastgoed & Smart Infrastructuur",
+          "beschrijving": "Beheren en verduurzamen van fysieke gebouwen en installaties door inzet van Meerjarenonderhoudsplannen (MJOP), energiemanagement (Paris Proof, BENG), IoT en Gebouwbeheersystemen (FMIS/GBS).",
+          "millerNiveau": "Shows How",
+          "boksa": {
+            "knowledge": [
+              "Bouwkundige en installatietechnische basisbegrippen",
+              "NEN 2767 conditiemeting en MJOP-methodiek",
+              "Energiemanagement (BENG, energielabels, warmtetransitie)",
+              "Smart Buildings, Internet of Things (IoT) en FMIS-systemen"
+            ],
+            "skills": [
+              "Conditiemetingen interpreteren en vertalen naar MJOP",
+              "Energieverbruiksdata analyseren en besparingskansen identificeren",
+              "Digitale FMIS-software configureren en benutten",
+              "Veiligheids- en arbo-risicoanalyses (RI&E) uitvoeren"
+            ],
+            "attitudes": [
+              "Zorg voor veiligheid en continuïteit",
+              "Oog voor milieudoelen en energie-efficiëntie",
+              "Technologisch adaptief"
+            ]
+          },
+          "deeltaken": [
+            {
+              "id": "dt-fm-3.1",
+              "code": "DT3.1",
+              "titel": "Gebouwconditie, onderhoudsplanning (MJOP) en energie analyseren",
+              "beschrijving": "Analyseert de technische staat van een pand en stelt een duurzaam meerjarenonderhoudsplan op.",
+              "millerNiveau": "Knows How",
+              "boksa": {
+                "knowledge": [
+                  "NEN 2767 systematiek",
+                  "Onderhoudsstrategieën (preventief, predictief)",
+                  "Duurzame materialen en circulariteit"
+                ],
+                "skills": [
+                  "Data-analyse van onderhoudskosten",
+                  "Levenscycluskosten (LCC) berekenen",
+                  "Onderhoudsplanning opstellen"
+                ],
+                "attitudes": [
+                  "Analytisch en gestructureerd",
+                  "Langetermijnperspectief"
+                ]
+              },
+              "prestaties": [
+                {
+                  "id": "pi-fm-3.1a",
+                  "code": "PI3.1a",
+                  "gekoppeldeDeeltaakCode": "DT3.1",
+                  "gekoppeldePrestatieCode": "PI3.1a",
+                  "titel": "Onderhouds- en verduurzamingsanalyse (MJOP) uitwerken",
+                  "formulering": "De student analyseert inspectiegegevens conform NEN 2767 en formuleert een duurzaam meerjarenonderhoudsplan.",
+                  "bloomWerkwoord": "Analyseren",
+                  "millerNiveau": "Shows How",
+                  "toetsing": "Beroepsproduct: MJOP & Verduurzamingsadvies",
+                  "toetscriterium": "Het plan verbindt conditiemetingen logisch met levensduurverlenging, energiebesparing en begrote onderhoudskosten.",
+                  "boksaAansluiting": {
+                    "kennis": "Technisch beheer en onderhoudsmethodieken",
+                    "vaardigheid": "Rekenmodellen en planningssoftware",
+                    "houding": "Zorgvuldige en toekomstgerichte afweging"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "dt-fm-3.2",
+              "code": "DT3.2",
+              "titel": "Slimme gebouwtechnologieën en FMIS integreren",
+              "beschrijving": "Selecteert en adviseert over smart building oplossingen, sensordata en FMIS ter optimalisatie van bezetting en energie.",
+              "millerNiveau": "Shows How",
+              "boksa": {
+                "knowledge": [
+                  "FMIS-architectuur (Topdesk, Planon, Facilitor)",
+                  "Sensortechnologie (bezetting, luchtkwaliteit CO2)",
+                  "Data-integratie en privacy (AVG)"
+                ],
+                "skills": [
+                  "Functioneel specificeren van FMIS-eisen",
+                  "Sensordata analyseren en visualiseren",
+                  "Digitale workflowautomatisering"
+                ],
+                "attitudes": [
+                  "Nieuwsgierig naar digitale innovaties",
+                  "Ethisch bewustzijn t.a.v. medewerkersdata"
+                ]
+              },
+              "prestaties": [
+                {
+                  "id": "pi-fm-3.2a",
+                  "code": "PI3.2a",
+                  "gekoppeldeDeeltaakCode": "DT3.2",
+                  "gekoppeldePrestatieCode": "PI3.2a",
+                  "titel": "Smart building en data-integratie adviesrapport opstellen",
+                  "formulering": "De student analyseert gebouwdata en ontwerpt een implementatieplan voor sensoring en FMIS-sturing.",
+                  "bloomWerkwoord": "Adviseren",
+                  "millerNiveau": "Shows How",
+                  "toetsing": "Adviesrapport & Dashboard demo",
+                  "toetscriterium": "Het advies toont aan hoe data-gedreven facilitair beheer leidt tot lagere energielasten en betere bezettingsgraad.",
+                  "boksaAansluiting": {
+                    "kennis": "Data-analyse en FMIS-kaders",
+                    "vaardigheid": "Dashboarding en requirementsontwerp",
+                    "houding": "Data-geïnformeerde en innovatieve mindset"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "dt-fm-3.3",
+              "code": "DT3.3",
+              "titel": "Veiligheid, arbo en compliance borgen",
+              "beschrijving": "Bewaakt wettelijke vereisten rond brandveiligheid, legionellapreventie, BHV en arboregels.",
+              "millerNiveau": "Shows How",
+              "boksa": {
+                "knowledge": [
+                  "Arbowetgeving en zorgplicht",
+                  "Bouwbesluit en brandveiligheidsvoorschriften",
+                  "Crisismanagement en calamiteitenplannen"
+                ],
+                "skills": [
+                  "Risico-inventarisatie en -evaluatie (RI&E)",
+                  "Noodplan en ontruimingsprotocol opstellen",
+                  "Audits op compliance uitvoeren"
+                ],
+                "attitudes": [
+                  "Hoge veiligheidssensitiviteit",
+                  "Besluitvaardig in risicovolle situaties"
+                ]
+              },
+              "prestaties": [
+                {
+                  "id": "pi-fm-3.3a",
+                  "code": "PI3.3a",
+                  "gekoppeldeDeeltaakCode": "DT3.3",
+                  "gekoppeldePrestatieCode": "PI3.3a",
+                  "titel": "Facilitaire risico-audit (RI&E) en calamiteitenplan opstellen",
+                  "formulering": "De student voert een risico-audit uit op gebouw- en werkplekveiligheid en stelt een passend actieplan op.",
+                  "bloomWerkwoord": "Realiseren",
+                  "millerNiveau": "Shows How",
+                  "toetsing": "RI&E rapportage & Calamiteitenprotocol",
+                  "toetscriterium": "Het plan identificeert alle relevante veiligheids- en compliancerisico's en biedt wettelijk conforme maatregelen.",
+                  "boksaAansluiting": {
+                    "kennis": "Wet- en regelgeving huisvesting en arbo",
+                    "vaardigheid": "Risicobeoordeling en prioritering",
+                    "houding": "Plichtsgetrouw en proactief"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "kt-fm-4",
+          "code": "KT4",
+          "titel": "Facilitaire Inkoop, Contractmanagement & Partnering",
+          "beschrijving": "Regisseren van het inkoopproces van facilitaire goederen en diensten, contractonderhandelingen voeren en strategisch prestatiemanagement toepassen met ketenpartners conform maatschappelijk verantwoord inkopen (MVI).",
+          "millerNiveau": "Shows How",
+          "boksa": {
+            "knowledge": [
+              "Inkoopproces volgens Van Weele (Tactisch, operationeel, strategisch)",
+              "Aanbestedingswet en Europese aanbestedingsregels",
+              "Contractmanagementmodellen (CATS CM)",
+              "Maatschappelijk Verantwoord Inkopen (MVI / social return)"
+            ],
+            "skills": [
+              "Programma van Eisen (PvE) en RFP opstellen",
+              "Onderhandelen en selectiecriteria wegen",
+              "Ketenrelaties en vendor performance sturen",
+              "Contractbeheer en conflictbemiddeling"
+            ],
+            "attitudes": [
+              "Zakelijke en ethische integriteit",
+              "Constructieve partnerschapsgedachte",
+              "Resultaatgericht en kostenbewust"
+            ]
+          },
+          "deeltaken": [
+            {
+              "id": "dt-fm-4.1",
+              "code": "DT4.1",
+              "titel": "Inkooptraject en Programma van Eisen specificeren",
+              "beschrijving": "Formuleert functionele specificaties en duurzaamheidseisen voor facilitaire diensten (catering, schoonmaak, beveiliging).",
+              "millerNiveau": "Knows How",
+              "boksa": {
+                "knowledge": [
+                  "Inkoopstrategieën en Kraljic matrix",
+                  "Functioneel versus technisch specificeren",
+                  "Social return en circulaire inkoopcriteria"
+                ],
+                "skills": [
+                  "Marktconsultatie uitvoeren",
+                  "Programma van Eisen schrijven",
+                  "Gunningscriteria definiëren (BVKV / EMVI)"
+                ],
+                "attitudes": [
+                  "Zorgvuldigheid en transparantie",
+                  "Duurzaamheidsambitie in contracten"
+                ]
+              },
+              "prestaties": [
+                {
+                  "id": "pi-fm-4.1a",
+                  "code": "PI4.1a",
+                  "gekoppeldeDeeltaakCode": "DT4.1",
+                  "gekoppeldePrestatieCode": "PI4.1a",
+                  "titel": "Programma van Eisen en inkoopdossier samenstellen",
+                  "formulering": "De student stelt een functioneel Programma van Eisen op met heldere gunningscriteria en MVI-eisen.",
+                  "bloomWerkwoord": "Specificeren",
+                  "millerNiveau": "Shows How",
+                  "toetsing": "Inkoopdossier & Aanbestedingsleidraad",
+                  "toetscriterium": "Het PvE is juridisch sluitend, stimuleert innovatie bij marktpartijen en borgt duurzame doelen.",
+                  "boksaAansluiting": {
+                    "kennis": "Inkoopkaders en functioneel specificeren",
+                    "vaardigheid": "RFP formuleren en gunningsmatrix opstellen",
+                    "houding": "Objectiviteit en professionaliteit"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "dt-fm-4.2",
+              "code": "DT4.2",
+              "titel": "Leveranciersselectie en contractonderhandelingen voeren",
+              "beschrijving": "Beoordeelt offertes objectief en voert contractonderhandelingen gericht op een win-win partnership.",
+              "millerNiveau": "Shows How",
+              "boksa": {
+                "knowledge": [
+                  "Onderhandelingstactieken (Harvard-methode)",
+                  "Contractuele risicoverdeling",
+                  "Juridische clausules en ontbindende voorwaarden"
+                ],
+                "skills": [
+                  "Offertes beoordelen en scoren",
+                  "Onderhandelingsgesprekken leiden",
+                  "Contractovereenkomsten opstellen"
+                ],
+                "attitudes": [
+                  "Eerlijkheid en zakelijke scherpte",
+                  "Oog voor langetermijnrelatie"
+                ]
+              },
+              "prestaties": [
+                {
+                  "id": "pi-fm-4.2a",
+                  "code": "PI4.2a",
+                  "gekoppeldeDeeltaakCode": "DT4.2",
+                  "gekoppeldePrestatieCode": "PI4.2a",
+                  "titel": "Gunningsadvies en onderhandelingssimulatie uitvoeren",
+                  "formulering": "De student evalueert offertes objectief via een gewogen matrix en voert een professionele onderhandeling.",
+                  "bloomWerkwoord": "Onderhandelen",
+                  "millerNiveau": "Shows How",
+                  "toetsing": "Gunningsadvies & Onderhandelingsassessment",
+                  "toetscriterium": "Het gunningsadvies is transparant onderbouwd en de onderhandeling toont evenwichtige beheersing van belangen.",
+                  "boksaAansluiting": {
+                    "kennis": "Beoordelingsmethodieken en contractrecht",
+                    "vaardigheid": "Commercieel en constructief onderhandelen",
+                    "houding": "Integriteit en standvastigheid"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "dt-fm-4.3",
+              "code": "DT4.3",
+              "titel": "Ketensturing en vendor performance borgen",
+              "beschrijving": "Bewaakt leveranciersprestaties, organiseert periodieke overleggen en stuurt op continue innovatie.",
+              "millerNiveau": "Shows How",
+              "boksa": {
+                "knowledge": [
+                  "Vendor rating modellen",
+                  "Contractbeheer conform CATS CM",
+                  "Geschillen- en escalatieladders"
+                ],
+                "skills": [
+                  "Periodieke voortgangsgesprekken voeren",
+                  "KPI-dashboards monitoren",
+                  "Verbetertrajecten initiëren"
+                ],
+                "attitudes": [
+                  "Partnergericht leiderschap",
+                  "Proactief communiceren"
+                ]
+              },
+              "prestaties": [
+                {
+                  "id": "pi-fm-4.3a",
+                  "code": "PI4.3a",
+                  "gekoppeldeDeeltaakCode": "DT4.3",
+                  "gekoppeldePrestatieCode": "PI4.3a",
+                  "titel": "Contractmanagementplan en evaluatiedossier beheren",
+                  "formulering": "De student richt een contractmanagementsysteem in en stuurt leveranciers prestatiegericht aan.",
+                  "bloomWerkwoord": "Managen",
+                  "millerNiveau": "Shows How",
+                  "toetsing": "Contractmanagementplan & Reviewverslag",
+                  "toetscriterium": "Het plan regelt de governance, prestatiemeting en conflictbeheersing helder en uitvoerbaar.",
+                  "boksaAansluiting": {
+                    "kennis": "Contractbeheermodellen",
+                    "vaardigheid": "Relatiemanagement en prestatiegesprekken",
+                    "houding": "Samenwerkingsgericht en doortastend"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "kt-fm-5",
+          "code": "KT5",
+          "titel": "Leidinggeven aan Facilitaire Transities, Projecten & Mensen",
+          "beschrijving": "Projectmatig sturen van facilitaire innovaties, verbouwingen en verhuizingen; leidinggeven aan facilitaire teams en coachen van professionals op wendbaarheid, gastvrijheid en eigenaarschap.",
+          "millerNiveau": "Does",
+          "boksa": {
+            "knowledge": [
+              "Projectmanagement methodieken (Prince2, Agile/Scrum in FM)",
+              "Verandermanagementmodellen (Kotter, Bridges, Prosci)",
+              "Situationeel leiderschap en teamdynamiek",
+              "Persoonlijk leiderschap en professionele ethiek"
+            ],
+            "skills": [
+              "Projectplanning en fasering (WBS, Gantt)",
+              "Stakeholdercommunicatie bij werkplekveranderingen",
+              "Teambuilding en intervisiebegeleiding",
+              "Zelfreflectie en conflictbeheersing"
+            ],
+            "attitudes": [
+              "Empathisch en inspirerend leiderschap",
+              "Besluitvaardigheid en stressbestendigheid",
+              "Ethisch reflectievermogen"
+            ]
+          },
+          "deeltaken": [
+            {
+              "id": "dt-fm-5.1",
+              "code": "DT5.1",
+              "titel": "Werkplekverandering en transitiemanagement ontwerpen",
+              "beschrijving": "Ontwerpt een veranderstrategie en communicatieplan om medewerkers te begeleiden naar een nieuw werkplekconcept.",
+              "millerNiveau": "Shows How",
+              "boksa": {
+                "knowledge": [
+                  "Psychologie van verandering en weerstand",
+                  "Communicatiemodellen en veranderinterventies",
+                  "Ambassadeursnetwerken in organisaties"
+                ],
+                "skills": [
+                  "Weerstandsanalyse en stakeholderdialoog",
+                  "Communicatiecampagne ontwerpen",
+                  "Interactieve workshops faciliteren"
+                ],
+                "attitudes": [
+                  "Inclusief en geduldig",
+                  "Positieve stimulans voor vernieuwing"
+                ]
+              },
+              "prestaties": [
+                {
+                  "id": "pi-fm-5.1a",
+                  "code": "PI5.1a",
+                  "gekoppeldeDeeltaakCode": "DT5.1",
+                  "gekoppeldePrestatieCode": "PI5.1a",
+                  "titel": "Veranderplan en adoptiestrategie voor werkplektransitie ontwerpen",
+                  "formulering": "De student formuleert een integraal verander- en communicatieplan om gebruikers succesvol te begeleiden in een nieuwe werkomgeving.",
+                  "bloomWerkwoord": "Begeleiden",
+                  "millerNiveau": "Shows How",
+                  "toetsing": "Veranderplan & Stakeholderpresentatie",
+                  "toetscriterium": "Het plan adresseert weerstand constructief en bevat concrete interventies voor gedragsadoptie en vitaliteit.",
+                  "boksaAansluiting": {
+                    "kennis": "Veranderkundige modellen en gedragspsychologie",
+                    "vaardigheid": "Veranderinterventies en communicatieplanning",
+                    "houding": "Empathisch en verbindend"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "dt-fm-5.2",
+              "code": "DT5.2",
+              "titel": "Facilitair projectmanagement en verhuizingen regisseren",
+              "beschrijving": "Managet een complex facilitair project (zoals een herinrichting, verhuizing of software-implementatie) binnen randvoorwaarden.",
+              "millerNiveau": "Shows How",
+              "boksa": {
+                "knowledge": [
+                  "Projectfasering (initiatief, definitie, ontwerp, voorbereiding, realisatie, nazorg)",
+                  "Risico- en budgetbeheersing",
+                  "Kwaliteitsborging in projecten"
+                ],
+                "skills": [
+                  "Projectinitiatiedocument (PID) schrijven",
+                  "Projectplanning en mijlpalen bewaken",
+                  "Projectvergaderingen voorzitten"
+                ],
+                "attitudes": [
+                  "Resultaatgericht en gestructureerd",
+                  "Oplossingsgericht bij tegenslag"
+                ]
+              },
+              "prestaties": [
+                {
+                  "id": "pi-fm-5.2a",
+                  "code": "PI5.2a",
+                  "gekoppeldeDeeltaakCode": "DT5.2",
+                  "gekoppeldePrestatieCode": "PI5.2a",
+                  "titel": "Projectplan en implementatieregie opleveren",
+                  "formulering": "De student stelt een professioneel Project Initiatie Document (PID) op en regisseert de mijlpalen, risico's en budgetten.",
+                  "bloomWerkwoord": "Plannen",
+                  "millerNiveau": "Shows How",
+                  "toetsing": "Projectmanagementplan (PID) & Voortgangsrapportage",
+                  "toetscriterium": "Het projectplan is compleet, hanteert een bewezen methodiek en borgt tijd, geld en scope effectief.",
+                  "boksaAansluiting": {
+                    "kennis": "Projectmanagement methodieken (Agile / Prince2)",
+                    "vaardigheid": "Risicomanagement en budgetbewaking",
+                    "houding": "Helder en doelgericht in sturing"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "dt-fm-5.3",
+              "code": "DT5.3",
+              "titel": "Coachen van facilitaire teams en professioneel leiderschap tonen",
+              "beschrijving": "Geeft situationeel leiding aan facilitaire teams, stimuleert continue feedback en reflecteert op eigen ethische keuzes.",
+              "millerNiveau": "Does",
+              "boksa": {
+                "knowledge": [
+                  "Coachend leiderschap en motivatietheorieën",
+                  "Feedbackmodellen en intervisie",
+                  "Beroepsethiek en diversiteit"
+                ],
+                "skills": [
+                  "Ontwikkel- en functioneringsgesprekken voeren",
+                  "Conflicthantering en de-escalatie",
+                  "Kritisch zelfreflectieverslag schrijven"
+                ],
+                "attitudes": [
+                  "Inspirerend, integer en authentiek",
+                  "Moed om moeilijke beslissingen te nemen"
+                ]
+              },
+              "prestaties": [
+                {
+                  "id": "pi-fm-5.3a",
+                  "code": "PI5.3a",
+                  "gekoppeldeDeeltaakCode": "DT5.3",
+                  "gekoppeldePrestatieCode": "PI5.3a",
+                  "titel": "Persoonlijk leiderschaps- en teamontwikkelingsdossier aantonen",
+                  "formulering": "De student demonstreert coachend leiderschap, leidt een teamontwikkelingstraject en reflecteert diepgaand op eigen beroepshandelen.",
+                  "bloomWerkwoord": "Realiseren",
+                  "millerNiveau": "Does",
+                  "toetsing": "Leiderschapsportfolio & Criteriumgericht interview (CGI)",
+                  "toetscriterium": "De student toont aantoonbare leiderschapsvaardigheden, bevordert teameffectiviteit en handelt consistent ethisch verantwoord.",
+                  "boksaAansluiting": {
+                    "kennis": "Teamdynamica en leiderschapsstijlen",
+                    "vaardigheid": "Coachen en reflecteren",
+                    "houding": "Zelfbewust, integer en mensgericht"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "leerjaren": [
+      {
+        "jaar": 1,
+        "titel": "Propedeuse: Grondslagen van Facility Management & Hospitality",
+        "fase": "Propedeuse",
+        "totaleEC": 60,
+        "thema": "Oriëntatie op de werkplek, facilitaire services, gebouwen en gastvrijheid",
+        "modules": [
+          {
+            "id": "mod-fm-101",
+            "code": "FM1.1",
+            "titel": "Inleiding Facility Management & Professionele Hospitality",
+            "ec": 15,
+            "studiebelastingUur": 420,
+            "leerjaar": 1,
+            "periode": "Periode 1",
+            "niveau": "Laag",
+            "millerNiveau": "Knows How",
+            "korteBeschrijving": "Fundament van het facilitaire speelveld: rollen van de FM-er, hostmanship, klantreizen en de relatie tussen primaire en secundaire processen.",
+            "toetsVorm": "Beroepsproduct & Mondelinge toelichting",
+            "leerprestaties": [
+              {
+                "id": "lp-fm-101a",
+                "code": "PI1.1a",
+                "titel": "Primaire en facilitaire processen in kaart brengen",
+                "formulering": "De student analyseert de samenhang tussen primaire organisatieprocessen en de ondersteunende facilitaire dienstverlening.",
+                "bloomWerkwoord": "Analyseren",
+                "millerNiveau": "Knows How",
+                "toetsing": "Procesanalyse & Posterpresentatie",
+                "toetscriterium": "De analyse onderscheidt scherp tussen primaire en secundaire processen en brengt raakvlakken in beeld.",
+                "boksaAansluiting": {
+                  "kennis": "Facilitaire theorieën en terminologie",
+                  "vaardigheid": "Procesmapping",
+                  "houding": "Klantgerichte instelling"
+                },
+                "gekoppeldeDeeltaakCode": "DT1.1"
+              },
+              {
+                "id": "lp-fm-101b",
+                "code": "PI2.1a",
+                "titel": "Customer journey en touchpoint-analyse uitvoeren",
+                "formulering": "De student brengt de gastvrijheidsbeleving van gebruikers in kaart via een customer journey en service blueprint.",
+                "bloomWerkwoord": "Demonstreren",
+                "millerNiveau": "Knows How",
+                "toetsing": "Service blueprint dossier",
+                "toetscriterium": "De blueprint identificeert alle kritische contactmomenten en verbetert de beleving meetbaar.",
+                "boksaAansluiting": {
+                  "kennis": "Service design en hostmanship",
+                  "vaardigheid": "Visualiseren van gebruikersreizen",
+                  "houding": "Empathie"
+                },
+                "gekoppeldeDeeltaakCode": "DT2.1"
+              }
+            ],
+            "weekplanning10Weken": [
+              {
+                "week": 1,
+                "thema": "Kick-off: Wat is modern Facility Management?",
+                "urenZelfstudie": 24,
+                "contactUren": 14,
+                "begeleidingUren": 4,
+                "leeractiviteiten": [
+                  "Interactieve openingshoorcollege",
+                  "Casusverkenning: De gastvrije campus"
+                ]
+              },
+              {
+                "week": 2,
+                "thema": "Primaire vs Secundaire bedrijfsprocessen",
+                "urenZelfstudie": 24,
+                "contactUren": 14,
+                "begeleidingUren": 4,
+                "leeractiviteiten": [
+                  "Procesflow workshop",
+                  "Interview met facilitair manager"
+                ]
+              },
+              {
+                "week": 3,
+                "thema": "Hospitality en Hostmanship in de praktijk",
+                "urenZelfstudie": 24,
+                "contactUren": 14,
+                "begeleidingUren": 4,
+                "leeractiviteiten": [
+                  "Mystery guest observatie",
+                  "Theorie over belevingswaarde"
+                ]
+              },
+              {
+                "week": 4,
+                "thema": "Customer Journey Mapping",
+                "urenZelfstudie": 24,
+                "contactUren": 14,
+                "begeleidingUren": 4,
+                "leeractiviteiten": [
+                  "Workshop service blueprinting",
+                  "Persona ontwikkeling"
+                ]
+              },
+              {
+                "week": 5,
+                "thema": "Touchpoint optimalisatie & Feedbackloops",
+                "urenZelfstudie": 24,
+                "contactUren": 14,
+                "begeleidingUren": 4,
+                "leeractiviteiten": [
+                  "Co-creatiesessie met eindgebruikers",
+                  "Formatieve feedbackronde"
+                ]
+              },
+              {
+                "week": 6,
+                "thema": "Facilitaire governance en wetgeving",
+                "urenZelfstudie": 24,
+                "contactUren": 14,
+                "begeleidingUren": 4,
+                "leeractiviteiten": [
+                  "Werkcollege contracten en normen",
+                  "Juridische quickscan"
+                ]
+              },
+              {
+                "week": 7,
+                "thema": "Data verzamelen in de organisatie",
+                "urenZelfstudie": 24,
+                "contactUren": 14,
+                "begeleidingUren": 4,
+                "leeractiviteiten": [
+                  "Veldonderzoek op locatie",
+                  "Datatriangulatie"
+                ]
+              },
+              {
+                "week": 8,
+                "thema": "Synthese van het analyse- en belevingsrapport",
+                "urenZelfstudie": 24,
+                "contactUren": 14,
+                "begeleidingUren": 4,
+                "leeractiviteiten": [
+                  "Peer review op conceptrapport",
+                  "Docentcoaching"
+                ]
+              },
+              {
+                "week": 9,
+                "thema": "Voorbereiding eindpresentatie en poster",
+                "urenZelfstudie": 24,
+                "contactUren": 14,
+                "begeleidingUren": 4,
+                "leeractiviteiten": [
+                  "Proefpresentaties",
+                  "Pitchtraining"
+                ]
+              },
+              {
+                "week": 10,
+                "thema": "Summatieve verantwoording & Expo",
+                "urenZelfstudie": 24,
+                "contactUren": 14,
+                "begeleidingUren": 4,
+                "toetsType": "Summatief",
+                "toetsOmschrijving": "Presentatie beroepsproduct & Criteriumgericht interview",
+                "leeractiviteiten": [
+                  "Beoordeling beroepsproduct",
+                  "Mondeling CGI"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "mod-fm-102",
+            "code": "FM1.2",
+            "titel": "Duurzame Werkplek & Huisvesting (Workplace Design)",
+            "ec": 15,
+            "studiebelastingUur": 420,
+            "leerjaar": 1,
+            "periode": "Periode 2",
+            "niveau": "Laag",
+            "millerNiveau": "Shows How",
+            "korteBeschrijving": "Onderzoek naar ergonomie, activiteitgerelateerd werken, verduurzaming van de kantooromgeving en welzijn van medewerkers.",
+            "toetsVorm": "Beroepsproduct: Werkplekontwerp & Milieuberekening",
+            "leerprestaties": [
+              {
+                "id": "lp-fm-102a",
+                "code": "PI1.2a",
+                "titel": "Werkplekconcept met circulariteitseisen ontwerpen",
+                "formulering": "De student ontwerpt een hybride werkplekconcept dat welzijn bevordert en voldoet aan circulariteitscriteria.",
+                "bloomWerkwoord": "Ontwerpen",
+                "millerNiveau": "Shows How",
+                "toetsing": "Ontwerpdossier & Maquette/3D-schets",
+                "toetscriterium": "Het ontwerp toont evenwichtige zonering, ergonomische verantwoording en circulaire materiaalkeuzes.",
+                "boksaAansluiting": {
+                  "kennis": "Activity based working en circulaire materialen",
+                  "vaardigheid": "Vlekkenplan tekenen",
+                  "houding": "Duurzaamheidsgerichtheid"
+                },
+                "gekoppeldeDeeltaakCode": "DT1.2"
+              }
+            ]
+          },
+          {
+            "id": "mod-fm-103",
+            "code": "FM1.3",
+            "titel": "Facilitaire Service Design & Operationeel Beheer",
+            "ec": 15,
+            "studiebelastingUur": 420,
+            "leerjaar": 1,
+            "periode": "Periode 3",
+            "niveau": "Midden",
+            "millerNiveau": "Shows How",
+            "korteBeschrijving": "Regisseren van facilitaire diensten: catering, schoonmaak, afvalbeheer en logistiek inclusief SLA-afspraken en kwaliteitsmetingen.",
+            "toetsVorm": "Beroepsproduct: Service Design Blueprint & SLA",
+            "leerprestaties": [
+              {
+                "id": "lp-fm-103a",
+                "code": "PI2.2a",
+                "titel": "Facilitair serviceconcept ontwerpen",
+                "formulering": "De student ontwikkelt een integraal serviceconcept inclusief SLA-indicatoren en begroting.",
+                "bloomWerkwoord": "Realiseren",
+                "millerNiveau": "Shows How",
+                "toetsing": "Serviceconcept dossier",
+                "toetscriterium": "Het serviceconcept is methodisch onderbouwd en financieel sluitend.",
+                "boksaAansluiting": {
+                  "kennis": "SLA-methodiek en hospitality",
+                  "vaardigheid": "Begroten en specificeren",
+                  "houding": "Servicegerichtheid"
+                },
+                "gekoppeldeDeeltaakCode": "DT2.2"
+              }
+            ]
+          },
+          {
+            "id": "mod-fm-104",
+            "code": "FM1.4",
+            "titel": "Facilitaire Bedrijfsvoering, Financiën & Data Analytics",
+            "ec": 15,
+            "studiebelastingUur": 420,
+            "leerjaar": 1,
+            "periode": "Periode 4",
+            "niveau": "Midden",
+            "millerNiveau": "Shows How",
+            "korteBeschrijving": "Budgetteren, kostenstructuren (TCO), KPI-dashboards en data-analyse van bezetting en energie in facilitaire organisaties.",
+            "toetsVorm": "Financiële business case & Dashboard analyse",
+            "leerprestaties": [
+              {
+                "id": "lp-fm-104a",
+                "code": "PI1.3a",
+                "titel": "Financiële business case en KPI-dashboard opstellen",
+                "formulering": "De student berekent de Total Cost of Ownership en bouwt een sturend KPI-dashboard.",
+                "bloomWerkwoord": "Adviseren",
+                "millerNiveau": "Shows How",
+                "toetsing": "Business case rapport & Dashboard",
+                "toetscriterium": "De financiële berekeningen zijn foutloos en de KPI's sluiten aan op de strategische doelen.",
+                "boksaAansluiting": {
+                  "kennis": "TCO en financiële kengetallen",
+                  "vaardigheid": "Excel/PowerBI modellering",
+                  "houding": "Cijfermatige scherpte"
+                },
+                "gekoppeldeDeeltaakCode": "DT1.3"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jaar": 2,
+        "titel": "Hoofdfase 1: Tactisch Managen, Smart Buildings & Inkoop",
+        "fase": "Hoofdfase 1",
+        "totaleEC": 60,
+        "thema": "Verdieping in gebouwtechnologie, inkoop, contractmanagement en veranderingen",
+        "modules": [
+          {
+            "id": "mod-fm-201",
+            "code": "FM2.1",
+            "titel": "Smart Buildings, Gebouwbeheer & MJOP",
+            "ec": 15,
+            "studiebelastingUur": 420,
+            "leerjaar": 2,
+            "periode": "Periode 1",
+            "niveau": "Midden",
+            "millerNiveau": "Shows How",
+            "korteBeschrijving": "Conditiemeting conform NEN 2767, meerjarenonderhoudsplanning (MJOP), IoT-sensoren en energie-optimalisatie (Paris Proof).",
+            "toetsVorm": "Beroepsproduct: MJOP & Smart Building Advies",
+            "leerprestaties": [
+              {
+                "id": "lp-fm-201a",
+                "code": "PI3.1a",
+                "titel": "MJOP en verduurzamingsadvies opstellen",
+                "formulering": "De student analyseert de technische conditie van vastgoed en stelt een duurzaam meerjarenonderhoudsplan op.",
+                "bloomWerkwoord": "Analyseren",
+                "millerNiveau": "Shows How",
+                "toetsing": "MJOP dossier & Verdediging",
+                "toetscriterium": "Het plan voldoet aan NEN 2767 en onderbouwt verduurzamingsstappen helder.",
+                "boksaAansluiting": {
+                  "kennis": "NEN 2767 en energienormen",
+                  "vaardigheid": "Onderhoudsplanning berekenen",
+                  "houding": "Grondigheid"
+                },
+                "gekoppeldeDeeltaakCode": "DT3.1"
+              }
+            ]
+          },
+          {
+            "id": "mod-fm-202",
+            "code": "FM2.2",
+            "titel": "Facilitaire Inkoop, Contractmanagement & Partnering",
+            "ec": 15,
+            "studiebelastingUur": 420,
+            "leerjaar": 2,
+            "periode": "Periode 2",
+            "niveau": "Midden",
+            "millerNiveau": "Shows How",
+            "korteBeschrijving": "Tactisch inkoopproces: programma van eisen, aanbestedingen, MVI-criteria en onderhandelingen met facilitaire dienstverleners.",
+            "toetsVorm": "Aanbestedingsdossier & Onderhandelingsassessment",
+            "leerprestaties": [
+              {
+                "id": "lp-fm-202a",
+                "code": "PI4.1a",
+                "titel": "Inkoopdossier en functioneel PvE samenstellen",
+                "formulering": "De student stelt een aanbestedingsleidraad op met functionele specificaties en duurzaamheidscriteria.",
+                "bloomWerkwoord": "Specificeren",
+                "millerNiveau": "Shows How",
+                "toetsing": "PvE & Gunningsleidraad",
+                "toetscriterium": "Het PvE is juridisch correct en stimuleert innovatie bij inschrijvers.",
+                "boksaAansluiting": {
+                  "kennis": "Inkoopproces en aanbestedingsrecht",
+                  "vaardigheid": "Specificeren en gunnen",
+                  "houding": "Integriteit"
+                },
+                "gekoppeldeDeeltaakCode": "DT4.1"
+              }
+            ]
+          },
+          {
+            "id": "mod-fm-203",
+            "code": "FM2.3",
+            "titel": "Strategisch Huisvestingsadvies & Workplace Innovation",
+            "ec": 15,
+            "studiebelastingUur": 420,
+            "leerjaar": 2,
+            "periode": "Periode 3",
+            "niveau": "Midden",
+            "millerNiveau": "Shows How",
+            "korteBeschrijving": "Complexe huisvestingsvraagstukken oplossen voor een echte opdrachtgever: scenario-analyse, flexibilisering en stakeholder alignment.",
+            "toetsVorm": "Beroepsproduct: Huisvestingsadviesrapport & Pitch",
+            "leerprestaties": [
+              {
+                "id": "lp-fm-203a",
+                "code": "PI1.2a",
+                "titel": "Integraal strategisch huisvestingsadvies uitbrengen",
+                "formulering": "De student formuleert een strategisch huisvestingsadvies inclusief scenariostudie en stakeholderverantwoording.",
+                "bloomWerkwoord": "Adviseren",
+                "millerNiveau": "Shows How",
+                "toetsing": "Adviesrapport & MT-presentatie",
+                "toetscriterium": "Het advies lost de strategische knelpunten op en biedt een haalbaar implementatiepad.",
+                "boksaAansluiting": {
+                  "kennis": "Scenarioplanning en vastgoedstrategie",
+                  "vaardigheid": "Adviseren op directieniveau",
+                  "houding": "Overtuigingskracht"
+                },
+                "gekoppeldeDeeltaakCode": "DT1.2"
+              }
+            ]
+          },
+          {
+            "id": "mod-fm-204",
+            "code": "FM2.4",
+            "titel": "Werkplektransitie, Verandermanagement & Leiderschap",
+            "ec": 15,
+            "studiebelastingUur": 420,
+            "leerjaar": 2,
+            "periode": "Periode 4",
+            "niveau": "Hoog",
+            "millerNiveau": "Shows How",
+            "korteBeschrijving": "Begeleiden van medewerkers bij de invoering van een nieuw kantoorconcept; omgaan met weerstand, adoptiecampagnes en teamcoaching.",
+            "toetsVorm": "Veranderplan & Gedragsinterventie showcase",
+            "leerprestaties": [
+              {
+                "id": "lp-fm-204a",
+                "code": "PI5.1a",
+                "titel": "Verander- en adoptiestrategie ontwerpen",
+                "formulering": "De student ontwerpt een veranderplan om medewerkers te begeleiden in de transitie naar hybride werken.",
+                "bloomWerkwoord": "Begeleiden",
+                "millerNiveau": "Shows How",
+                "toetsing": "Veranderdossier & Workshopdemo",
+                "toetscriterium": "Het plan hanteert erkende veranderkundige modellen en biedt praktische adoptie-interventies.",
+                "boksaAansluiting": {
+                  "kennis": "Verandermanagement (Kotter/Bridges)",
+                  "vaardigheid": "Faciliteren van sessies",
+                  "houding": "Verbindend leiderschap"
+                },
+                "gekoppeldeDeeltaakCode": "DT5.1"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jaar": 3,
+        "titel": "Hoofdfase 2: Praktijkstage & Specialisatie",
+        "fase": "Hoofdfase 2",
+        "totaleEC": 60,
+        "thema": "Beroepspraktijkervaring en verbreding of verdieping in facilitaire minors",
+        "modules": [
+          {
+            "id": "mod-fm-301",
+            "code": "FM3.1",
+            "titel": "Facilitaire Beroepsstage & Praktijkonderzoek",
+            "ec": 30,
+            "studiebelastingUur": 840,
+            "leerjaar": 3,
+            "periode": "Semester 1",
+            "niveau": "Hoog",
+            "millerNiveau": "Does",
+            "korteBeschrijving": "20 weken fulltime meewerken en zelfstandig een praktijkverbetering onderzoeken en implementeren in een professionele facilitaire organisatie.",
+            "toetsVorm": "Stageportfolio, Praktijkbeoordeling & Criteriumgericht interview",
+            "leerprestaties": [
+              {
+                "id": "lp-fm-301a",
+                "code": "PI5.2a",
+                "titel": "Zelfstandig professioneel faciliteren en projectleiderschap tonen",
+                "formulering": "De student voert zelfstandig facilitaire taken en projecten uit binnen een authentieke organisatiecontext.",
+                "bloomWerkwoord": "Realiseren",
+                "millerNiveau": "Does",
+                "toetsing": "Stagebeoordeling door praktijkbegeleider & CGI",
+                "toetscriterium": "De student functioneert op startbekwaam hbo-niveau met aantoonbare regievaardigheden.",
+                "boksaAansluiting": {
+                  "kennis": "Organisatieprocessen in de praktijk",
+                  "vaardigheid": "Projectmatig werken en communiceren",
+                  "houding": "Zelfstandigheid en integriteit"
+                },
+                "gekoppeldeDeeltaakCode": "DT5.2"
+              }
+            ]
+          },
+          {
+            "id": "mod-fm-302",
+            "code": "FM3.2",
+            "titel": "Minorkeuze: Corporate Real Estate & Sustainable FM",
+            "ec": 30,
+            "studiebelastingUur": 840,
+            "leerjaar": 3,
+            "periode": "Semester 2",
+            "niveau": "Hoog",
+            "millerNiveau": "Shows How",
+            "korteBeschrijving": "Verdiepende minor in strategisch vastgoedbeheer, circulaire gebiedsontwikkeling of internationale hospitality innovatie.",
+            "toetsVorm": "Minorportfolio & Onderzoeksartikel",
+            "leerprestaties": [
+              {
+                "id": "lp-fm-302a",
+                "code": "PI1.2a",
+                "titel": "Verdiepende vastgoed- of hospitality-innovatie realiseren",
+                "formulering": "De student ontwerpt een geavanceerde innovatie op het snijvlak van vastgoed, duurzaamheid en services.",
+                "bloomWerkwoord": "Ontwerpen",
+                "millerNiveau": "Shows How",
+                "toetsing": "Minorportfolio & Examen",
+                "toetscriterium": "Het werk getuigt van specialistische diepgang en kritische academische/praktische reflectie.",
+                "boksaAansluiting": {
+                  "kennis": "Specialistische domeinkennis",
+                  "vaardigheid": "Onderzoekend vermogen",
+                  "houding": "Innovatieve ambitie"
+                },
+                "gekoppeldeDeeltaakCode": "DT1.2"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "jaar": 4,
+        "titel": "Afstudeerfase: Strategische Regie & Beroepsbekwaamheid",
+        "fase": "Afstudeerfase",
+        "totaleEC": 60,
+        "thema": "Strategische advisering, complexe innovaties en afstudeerproject in de praktijk",
+        "modules": [
+          {
+            "id": "mod-fm-401",
+            "code": "FM4.1",
+            "titel": "Strategisch Transitiemanagement & Workplace Leadership",
+            "ec": 30,
+            "studiebelastingUur": 840,
+            "leerjaar": 4,
+            "periode": "Semester 1",
+            "niveau": "Hoog",
+            "millerNiveau": "Does",
+            "korteBeschrijving": "Integrale regie over complexe veranderopgaven: energietransitie, herhuisvesting of heroriëntatie van de facilitaire keten op directieniveau.",
+            "toetsVorm": "Strategisch transitieplan & Directie-assessment",
+            "leerprestaties": [
+              {
+                "id": "lp-fm-401a",
+                "code": "PI1.3a",
+                "titel": "Strategische directieadvisering en transitieplan verantwoorden",
+                "formulering": "De student formuleert een integraal strategisch transitieadvies en verdedigt dit succesvol voor een directiepanel.",
+                "bloomWerkwoord": "Adviseren",
+                "millerNiveau": "Does",
+                "toetsing": "Adviesdossier & Directieverdediging",
+                "toetscriterium": "Het advies getuigt van strategisch inzicht, ethisch besef en solide financieel-operationele haalbaarheid.",
+                "boksaAansluiting": {
+                  "kennis": "Strategisch leiderschap en governance",
+                  "vaardigheid": "Overtuigend presenteren en debatteren",
+                  "houding": "Gezag en integriteit"
+                },
+                "gekoppeldeDeeltaakCode": "DT1.3"
+              }
+            ]
+          },
+          {
+            "id": "mod-fm-402",
+            "code": "FM4.2",
+            "titel": "Afstudeerproject: Beroepsproduct & Mondelinge Verantwoording (CGI)",
+            "ec": 30,
+            "studiebelastingUur": 840,
+            "leerjaar": 4,
+            "periode": "Semester 2",
+            "niveau": "Hoog",
+            "millerNiveau": "Does",
+            "korteBeschrijving": "Meesterproef: zelfstandig opleveren en empirisch valideren van een strategisch beroepsproduct voor een externe opdrachtgever met slotverdediging (CGI).",
+            "toetsVorm": "Afstudeerberoepsproduct, Verantwoordingsverslag & Criteriumgericht interview (CGI)",
+            "leerprestaties": [
+              {
+                "id": "lp-fm-402a",
+                "code": "PI5.3a",
+                "titel": "Aantonen van integrale hbo-eindbekwaamheid in Facility Management",
+                "formulering": "De student levert zelfstandig een gevalideerd, innovatief beroepsproduct op dat aantoonbaar bijdraagt aan de oplossing van een complex facilitair praktijkprobleem.",
+                "bloomWerkwoord": "Realiseren",
+                "millerNiveau": "Does",
+                "toetsing": "Beroepsproduct, Onderzoeksverantwoording & Mondeling examen (CGI)",
+                "toetscriterium": "Het werk voldoet aan alle kwaliteitsstandaarden van NLQF 6 en het Landelijk Opleidingsprofiel Facility Management.",
+                "boksaAansluiting": {
+                  "kennis": "Integrale vakkennis en methoden",
+                  "vaardigheid": "Onderzoekend en ontwerpgericht vermogen",
+                  "houding": "Professionele autonomie en verantwoordelijkheid"
+                },
+                "gekoppeldeDeeltaakCode": "DT5.3"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
