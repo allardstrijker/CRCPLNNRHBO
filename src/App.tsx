@@ -1,3 +1,4 @@
+import "./kolommen.css";
 import React, { useState } from "react";
 import { CurriculumProvider, useCurriculum } from "./context/CurriculumContext";
 import { Header } from "./components/Header";
@@ -68,7 +69,7 @@ const MainContent: React.FC = () => {
   const [isResetModalOpen, setIsResetModalOpen] = useState(false);
 
   // Document navigation & Collapsible state
-  const [isSidebarOpen, setIsSidebarOpen] = useState(true);
+  const [isSidebarOpen, setIsSidebarOpen] = useState(() => window.innerWidth >= 1024);
   const [expandedSections, setExpandedSections] = useState<Record<string, boolean>>(() => {
     const init: Record<string, boolean> = {};
     ALL_SECTION_IDS.forEach((id) => {
@@ -175,7 +176,7 @@ const MainContent: React.FC = () => {
       />
 
       {/* Main Workspace Layout with Document Table of Contents & Content */}
-      <div className="flex-1 flex items-start w-full relative">
+      <div className={`as-layout hbo-layout relative ${isSidebarOpen ? "" : "dicht"}`}>
         {/* Inhoudsopgave Sidebar */}
         <InhoudsopgaveSidebar
           isOpen={isSidebarOpen}
@@ -190,7 +191,14 @@ const MainContent: React.FC = () => {
         />
 
         {/* Content Area */}
-        <main className="flex-1 min-w-0 p-4 lg:p-8 overflow-y-auto">
+        <main className="min-w-0 overflow-y-auto">
+          <nav className="as-box as-toc" aria-label="Hoofdstuknavigatie">
+            <button type="button" disabled={currentStep === 0} onClick={() => handleSelectChapter((currentStep - 1) as CurriculumStep)}>Vorige</button>
+            <button type="button" onClick={() => setViewMode(viewMode === "document" ? "chapter" : "document")}>
+              {viewMode === "document" ? "Hoofdstukweergave" : "Volledig dossier"}
+            </button>
+            <button type="button" disabled={currentStep === 11} onClick={() => handleSelectChapter((currentStep + 1) as CurriculumStep)}>Volgende</button>
+          </nav>
           {viewMode === "document" ? (
             <FullDocumentDossierView
               expandedSections={expandedSections}
@@ -265,6 +273,23 @@ const MainContent: React.FC = () => {
             </div>
           )}
         </main>
+        <div className="as-right">
+  <div className="as-box as-links" role="navigation" aria-label="Andere websites">
+    <h2>Andere websites</h2>
+      <a href="https://www.allardstrijker.nl/">Allard Strijker</a>
+      <a href="https://ainieuws.allardstrijker.nl/">AI nieuws</a>
+      <a href="https://allardstrijker.github.io/toetsingai/">AI en toetsing</a>
+      <a href="https://allardstrijker.github.io/21ev/">Algemene vaardigheden</a>
+      <a href="https://avatars.allardstrijker.nl/">Collegiale consultatie</a>
+      <a href="https://curriculumontwikkeling.allardstrijker.nl/">Curriculumontwikkeling</a>
+      <a href="https://allardstrijker.github.io/CRCPLNNR/">Curriculumplanner</a>
+      <a href="https://allardstrijker.github.io/CRCPLNNRHBO/" aria-current="true">Curriculumplanner hbo</a>
+      <a href="https://allardstrijker.github.io/DGAI2026/">Digitale geletterdheid en AI</a>
+      <a href="https://allardstrijker.github.io/Mindmaps/">Mindmaps</a>
+      <a href="https://prompts.allardstrijker.nl/">Prompts</a>
+      <a href="https://toetsing.allardstrijker.nl/">Toetsing</a>
+  </div>
+</div>
       </div>
 
       {/* Modals & AI Drawer */}
